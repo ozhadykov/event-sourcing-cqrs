@@ -1,0 +1,9 @@
+# IDE
+.idea
+.vscode
+
+# TS/JS dev
+node_modules
+
+# Logs/Help files
+repomix-output.*
